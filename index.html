@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine Letter</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("pic1.jpg") no-repeat center center fixed;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 1s ease-in-out;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 { color: #e63946; }
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    width: 70%;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #e63946;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c9182b;
+}
+
+.letter {
+    margin-top: 20px;
+    line-height: 1.6;
+    font-size: 18px;
+    white-space: pre-line;
+    display: none;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Letter for you, my Yna</h1>
+    <p>Enter the password to open the letter</p>
+
+    <input type="password" id="passInput" placeholder="Enter password">
+    <br>
+    <button onclick="checkPassword()">Unlock</button>
+
+    <div id="error"></div>
+
+    <!-- Music -->
+    <audio id="bgmusic" loop>
+        <source src="Mundo.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="letter" id="letter"></div>
+
+    <p><b>— From: Your Husband, Marcus</b></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
